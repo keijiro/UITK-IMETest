@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="root" style="position: absolute; top: 20px; left: 20px; right: 20px; bottom: 20px;">
+        <ui:TextField name="input-field" multiline="true" style="flex-grow: 1; -unity-font-definition: url(&quot;project://database/Assets/UITK/NotoSansJP-ExtraLight.ttf?fileID=12800000&amp;guid=43027438da1554d129458bd0c4b7b04d&amp;type=3#NotoSansJP-ExtraLight&quot;);"/>
+        <ui:Label text="Label" name="display-label" style="flex-grow: 1; -unity-font-definition: url(&quot;project://database/Assets/UITK/NotoSansJP-ExtraLight.ttf?fileID=12800000&amp;guid=43027438da1554d129458bd0c4b7b04d&amp;type=3#NotoSansJP-ExtraLight&quot;);"/>
+    </ui:VisualElement>
+</ui:UXML>
